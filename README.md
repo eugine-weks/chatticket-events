@@ -52,5 +52,5 @@ Track live engineering progress in the **[Issues](../../issues)** tab and our **
 ## 👨‍💻 Author
 **Eugine Weks** — Full-Stack Developer & Founder of **Fixera Platforms**  
 * Portfolio: [eugineweks.vercel.app](https://eugineweks.vercel.app)  
-* LinkedIn: [https://linkedin.com](https://www.linkedin.com/in/eugine-weks-b22652384)
+* LinkedIn: [https://www.linkedin.com/in/eugine-weks-b22652384](https://www.linkedin.com/in/eugine-weks-b22652384)
 * 
